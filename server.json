@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.sghomescan/sg-home-scan",
-  "title": "SG Home Scan (Singapore Real Estate Due-Diligence)",
-  "description": "Free, zero-auth Remote MCP Server for Singapore HDB & Condo due-diligence: live OneMap geocoding & 08:30 commutes, 1km MOE schools, URA Master Plan 2025, live URA condo caveats & rental yields, HDB resale & lease, walkable amenities, and 3D floor view & West Sun.",
+  "title": "SG Home Scan \u2014 Singapore Property Scanner",
+  "description": "Singapore HDB & Condo due-diligence: 1km MOE schools, URA MP2025/PSF/yield, walkable POIs & 3D view.",
   "websiteUrl": "https://sghomescan.com",
   "repository": {
     "url": "https://github.com/Sin991114/sghomescan-mcp",
