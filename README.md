@@ -71,10 +71,11 @@ claude mcp add --transport http sg-home-scan https://sghomescan.com/mcp
 
 ---
 
-## Included MCP Tools (5)
+## Included MCP Tools (6)
 
 | Tool | Description |
 | :--- | :--- |
+| `find_sg_homes_by_criteria` | Reverse-discover matching HDB precincts & URA private condos islandwide (5,754 estates) by budget, flat type, PSF, freehold/lease, URA rental yield, specific 1km MOE primary school, MRT walk, workplace commute, quietness & walkability. |
 | `search_sg_property` | Search any 6-digit Singapore postal code, HDB block, condo name, or street via live OneMap SLA geocoding. |
 | `analyze_sg_property` | Full 6-dimension homebuyer scorecard (schools, URA MP2025, commutes, noise, walkable amenities, NEA dengue, live HDB/URA PSF & yield, optional 3D floor view). |
 | `compare_sg_properties` | Side-by-side comparison of 2–3 Singapore properties with buyer personas (`balanced`, `family`, `commuter`, `investor`) and optional shared workplace commute. |

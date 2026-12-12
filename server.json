@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.sghomescan/sg-home-scan",
   "title": "SG Home Scan \u2014 Singapore Property Scanner",
-  "description": "Singapore HDB & Condo due-diligence: 1km MOE schools, URA MP2025/PSF/yield, walkable POIs & 3D view.",
+  "description": "Discover & audit SG HDB/Condos: reverse finder, 1km MOE schools, URA PSF/yield, walkable POIs & 3D.",
   "websiteUrl": "https://sghomescan.com",
   "repository": {
     "url": "https://github.com/Sin991114/sghomescan-mcp",
     "source": "github"
   },
-  "version": "2.1.0",
+  "version": "2.2.0",
   "remotes": [
     {
       "type": "streamable-http",
